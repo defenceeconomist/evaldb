@@ -1597,5 +1597,286 @@
     "related_records": [
       "EVAL-019"
     ]
+  },
+  "EVAL-048": {
+    "selection_status": "Include",
+    "selection_reason": "Completed NAO value-for-money audit with a documented evidence base and direct use for MOD portfolio affordability.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Value-for-money audit",
+    "evidence_family": "Audit",
+    "business_case_uses": [
+      "Financial",
+      "Strategic",
+      "Management"
+    ],
+    "topics": [
+      "Governance & finance",
+      "Acquisition & support"
+    ],
+    "decision_use": "Stress-test the affordability and efficiency assumptions behind investment portfolio options and record how emerging cost pressures would be handled.",
+    "transfer_boundary": "The audit examines how the plan was prepared and how affordability risks were addressed. It provides no estimate of savings realised or the future performance of individual projects.",
+    "relevance_basis": "Direct UK defence evidence",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "Direct MOD evidence for portfolio affordability, cost-estimate assurance and ownership of efficiency assumptions.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": [
+      "EVAL-023",
+      "EVAL-024"
+    ]
+  },
+  "EVAL-049": {
+    "selection_status": "Include",
+    "selection_reason": "Completed audit with documented site sampling and an applicable method for comparing family service needs.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Performance audit",
+    "evidence_family": "Audit",
+    "business_case_uses": [
+      "Management",
+      "Economic"
+    ],
+    "topics": [
+      "Estates & infrastructure",
+      "People & culture"
+    ],
+    "decision_use": "Define which family and civilian support services to assess when comparing remote estate and staffing options.",
+    "transfer_boundary": "The nine US sites were purposively selected. Their vacancy rates and service arrangements cannot be generalised to the US estate or adopted as UK benchmarks.",
+    "relevance_basis": "International defence comparator",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "Relevant to the MOD appraisal of family support, accommodation and civilian staffing at remote sites.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": [
+      "EVAL-014",
+      "EVAL-020"
+    ]
+  },
+  "EVAL-050": {
+    "selection_status": "Include",
+    "selection_reason": "Completed UK MOD evaluation with a full report and useful implementation evidence; the proposed use respects the limits of the impact evidence.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Process, impact and value-for-money evaluation",
+    "evidence_family": "Evaluation",
+    "business_case_uses": [
+      "Economic",
+      "Management"
+    ],
+    "topics": [
+      "People & culture",
+      "Estates & infrastructure"
+    ],
+    "decision_use": "Appraise changes to overseas accompaniment and allowances using pilot delivery evidence and specify what retention and housing outcomes to measure.",
+    "transfer_boundary": "First-year fieldwork was concentrated in Cyprus. Retention evidence used self-reported intentions and had no retention baseline. The analysis supplies no transferable estimate of changes in retention or housing demand.",
+    "relevance_basis": "Direct UK defence evidence",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "Direct MOD evidence on overseas accommodation entitlements, family support and implementation of an expanded offer.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": []
+  },
+  "EVAL-051": {
+    "selection_status": "Include",
+    "selection_reason": "Full evaluation offers traceable implementation and participant experience evidence for a defined MOD design decision.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Programme evaluation",
+    "evidence_family": "Evaluation",
+    "business_case_uses": [
+      "Management",
+      "Strategic"
+    ],
+    "topics": [
+      "People & culture",
+      "Governance & finance"
+    ],
+    "decision_use": "Specify participant feedback, governance and longer-term outcome measures when appraising survivor-centred defence culture interventions.",
+    "transfer_boundary": "Low participation in the research and limited representation of people who declined engagement constrain inference. The Canadian settlement and governance context differ from the UK.",
+    "relevance_basis": "International defence comparator",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "A Canadian comparator for MOD survivor support, organisational learning and evaluation of defence culture initiatives.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": [
+      "EVAL-039"
+    ]
+  },
+  "EVAL-052": {
+    "selection_status": "Include",
+    "selection_reason": "Full performance audit with documented methods and a distinct whole-pathway question alongside the existing retention and naval pilot studies.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Performance audit",
+    "evidence_family": "Audit",
+    "business_case_uses": [
+      "Management",
+      "Strategic"
+    ],
+    "topics": [
+      "People & culture",
+      "Training & skills"
+    ],
+    "decision_use": "Test whether recruitment targets, ownership of applicant attrition and funded training capacity are aligned in workforce business cases.",
+    "transfer_boundary": "Recruitment and training data cover a specified Canadian audit period. Institutional arrangements differ and the audit does not estimate the effect of any individual reform.",
+    "relevance_basis": "International defence comparator",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "Relevant to MOD recruitment assurance, training capacity and how to monitor candidate attrition across the recruitment pathway.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": [
+      "EVAL-005",
+      "EVAL-030"
+    ]
+  },
+  "EVAL-053": {
+    "selection_status": "Include",
+    "selection_reason": "Completed four-module evaluation supports a concrete training design decision with explicit limits on interpreting throughput.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Programme evaluation",
+    "evidence_family": "Evaluation",
+    "business_case_uses": [
+      "Management"
+    ],
+    "topics": [
+      "Training & skills",
+      "People & culture"
+    ],
+    "decision_use": "Specify practical exercises and post-course performance measures when appraising justice, complaints and grievance training delivery.",
+    "transfer_boundary": "The comparison of course throughput describes a change in delivery format and reach. The evidence cannot isolate the effect of virtual provision on competence. Canadian military justice requirements differ from the UK’s.",
+    "relevance_basis": "International defence comparator",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "A defence comparator for MOD grievance training, oversight of professional standards and evaluating application of learning.",
+    "review_action": "Check applicability when using in a new business case.",
+    "related_records": [
+      "EVAL-001"
+    ]
+  },
+  "EVAL-054": {
+    "selection_status": "Include with limits",
+    "selection_reason": "Inspection synthesis with substantive findings on a defined welfare-control question; C2 is conditional because its evidence is inspection-based.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Conditional",
+      "C3": "Pass",
+      "C4": "Pass",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Inspectorate performance review",
+    "evidence_family": "Audit",
+    "business_case_uses": [
+      "Management"
+    ],
+    "topics": [
+      "Training & skills",
+      "People & culture",
+      "Estates & infrastructure"
+    ],
+    "decision_use": "Prioritise follow-up on accommodation and the welfare of trainees awaiting course starts in initial training assurance plans.",
+    "transfer_boundary": "The findings describe inspected sites and exclude Reserve training for this cycle. This inspection synthesis does not estimate the effects of any specific intervention or represent all establishments.",
+    "relevance_basis": "Direct UK defence evidence",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "Directly relevant to MOD assurance of trainee welfare and the conditions that support training delivery.",
+    "review_action": "Retain as inspection evidence for welfare assurance only.",
+    "related_records": [
+      "EVAL-014"
+    ]
+  },
+  "EVAL-055": {
+    "selection_status": "Include with limits",
+    "selection_reason": "Completed audit with an applicable portfolio governance question; C4 is conditional because the methods were consulted in Swedish and paraphrased for the library.",
+    "criteria_results": {
+      "C1": "Pass",
+      "C2": "Pass",
+      "C3": "Pass",
+      "C4": "Conditional",
+      "C5": "Pass",
+      "C6": "Pass",
+      "C7": "Pass",
+      "C8": "Pass"
+    },
+    "review_date": "2026-12-12",
+    "review_basis": "Editorial screening against policy v1.0 using the full primary report and source locators.",
+    "evidence_type": "Performance audit",
+    "evidence_family": "Audit",
+    "business_case_uses": [
+      "Management",
+      "Financial",
+      "Strategic"
+    ],
+    "topics": [
+      "Governance & finance"
+    ],
+    "decision_use": "Test whether portfolio governance makes proposed trade-offs explicit and connects cost and delivery monitoring to a named decision owner.",
+    "transfer_boundary": "The audit concerns Swedish resource governance. The institutional context differs from MOD. Methods were paraphrased from the Swedish report and findings were cross-checked against the official English summary.",
+    "relevance_basis": "International defence comparator",
+    "access_level": "Full report consulted",
+    "uk_mod_relevance": "A comparator for MOD financial governance, portfolio decision rights and auditability of resource prioritisation.",
+    "review_action": "Check translated claims against the original Swedish passages before decision-critical use.",
+    "related_records": [
+      "EVAL-048"
+    ]
   }
 }

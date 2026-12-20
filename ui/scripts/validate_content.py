@@ -6,12 +6,12 @@ from urllib.parse import urlsplit,unquote
 from collections import Counter
 ROOT=pathlib.Path(__file__).resolve().parents[1];dist=ROOT/'dist'
 s=(dist/'data.js').read_text();records=json.loads(s[s.index('['):s.rindex(']')+1]);baseline=json.loads((ROOT/'content/catalogue.json').read_text());reviews=json.loads((ROOT/'content/review.json').read_text())
-assert len(records)==28
-assert len({r['evaluation_id'] for r in records})==28
-assert len({r['source_page_url'] for r in records})==28
-assert Counter(r['selection_status'] for r in records)=={'Include':28}
-assert {r['evaluation_id'] for r in records} == {r['evaluation_id'] for r in baseline if reviews[r['evaluation_id']]['selection_status'] == 'Include'}
+assert len({r['evaluation_id'] for r in baseline})==len(baseline)
+assert set(reviews)=={r['evaluation_id'] for r in baseline}
 baseline = [r for r in baseline if reviews[r['evaluation_id']]['selection_status'] == 'Include']
+assert len(records)==len(baseline)
+assert all(r['selection_status']=='Include' for r in records)
+assert len({r['source_page_url'] for r in records})==len(records)
 for r,b in zip(records,baseline):
  assert r['evaluation_id']==b['evaluation_id']
  for k in ['source_title','evaluation_question','methods','findings','recommendations','conclusions','transferable_lesson','refs','source_page_url','source_file_url']:assert r.get(k)==b.get(k),(r['evaluation_id'],k)
@@ -25,7 +25,7 @@ for r,b in zip(records,baseline):
 assert all(set(r['related_records']) <= {x['evaluation_id'] for x in records} for r in records)
 for name in ['evaluation_summaries','evaluation_sources','content_review']:
  with (dist/f'{name}.csv').open(encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
- assert len(rows)==28 and len({r['evaluation_id'] for r in rows})==28
+ assert [r['evaluation_id'] for r in rows]==[r['evaluation_id'] for r in records]
  for row,record in zip(rows,records):
   for key in ['decision_use','selection_status','transfer_boundary','evidence_type']:assert row[key]==record[key]
  parent=ROOT.parent/'outputs'/f'{name}.csv'
@@ -53,4 +53,4 @@ for path,p in parsed.items():
   assert target.exists(),(path,link)
   if parts.fragment and target in parsed:assert parts.fragment in parsed[target].ids,(path,link)
  assert '{{' not in path.read_text(),path
-print(json.dumps({'result':'PASS','records':28,'decisions':dict(Counter(r['selection_status'] for r in records)),'html_pages':len(parsed),'csv_round_trip':'passed','original_narratives':'preserved','internal_links':'passed'}))
+print(json.dumps({'result':'PASS','records':len(records),'decisions':dict(Counter(r['selection_status'] for r in records)),'html_pages':len(parsed),'csv_round_trip':'passed','original_narratives':'preserved','internal_links':'passed'}))

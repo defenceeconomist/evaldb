@@ -2,7 +2,7 @@
 
 Public site: http://luke-mac-mini.local/evaluation-database/
 
-The public library contains only the 28 records marked `Include`. The full 47-record catalogue and review remain in `content/` as editorial sources. The builder filters public data, CSV downloads, review documentation and related-record links to the published set.
+The public library contains records marked `Include`. The full catalogue and review remain in `content/` as editorial sources. Monthly searches and screening decisions are logged in `../outputs/evaluation-search-log/`. The builder filters public data, CSV downloads, review documentation and related-record links to the published set.
 
 The first page is a searchable table with left-side dropdown filters; report titles open a separate detail page. There are no shortlists or browser-saved state. The existing Mac mini portal serves `dist/` directly.
 
